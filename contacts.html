@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B0D10">
+  <meta name="description" content="FIRST TOUCH — футбольная экипировка и культура игры.">
+  <title>Контакты — FIRST TOUCH</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">FIRST<span>TOUCH</span><i>.</i></a>
+  <nav class="navigation" id="navigation">
+    <a href="index.html">Главная</a><a href="catalog.html">Каталог</a>
+    <a href="teams.html">Командам</a><a href="about.html">О бренде</a>
+    <a href="contacts.html" class="active">Контакты</a>
+  </nav>
+  <div class="header-actions">
+    <button class="cart-button" id="openCart">КОРЗИНА <span id="cartCount">0</span></button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+  </div>
+</header>
+<main class="ft-page">
+  <section class="ft-contact-hero"><span class="section-label">FIRST TOUCH / CONTACT — 003</span><h1>ДАВАЙ<br><em>НА СВЯЗЬ.</em></h1><p>Есть вопрос по экипировке, заказу или сотрудничеству?<br>Давай обсудим детали.</p><div class="ft-contact-hero-foot"><span>GET IN TOUCH</span><span>WE ARE READY ↓</span></div></section>
+  <section class="section ft-contact-layout">
+    <div class="ft-contact-info"><span class="section-label">01 / GET IN TOUCH</span><h2>МЫ ОТКРЫТЫ<br>К ОБЩЕНИЮ<span>.</span></h2><p>FIRST TOUCH — проект для тех, кто живёт футболом. Напиши нам, если нужна помощь с выбором товара или хочешь обсудить экипировку для своей команды.</p>
+      <a class="ft-contact-card" href="teams.html"><span>01 / ДЛЯ КОМАНД</span><strong>Командная экипировка <i>↗</i></strong><small>Перейти к заявке</small></a>
+      <a class="ft-contact-card" href="catalog.html"><span>02 / КАТАЛОГ</span><strong>Посмотреть ассортимент <i>↗</i></strong><small>Найти свою экипировку</small></a>
+      <div class="ft-contact-card"><span>03 / НАШ ПОДХОД</span><strong>FOOTBALL. QUALITY. DETAILS.</strong><small>Твоё первое касание к победе.</small></div>
+    </div>
+    <div class="ft-contact-form-wrap"><span class="section-label">02 / SEND A MESSAGE</span><h2>НАПИШИ НАМ<span>.</span></h2><p>Заполни форму — мы подготовим сообщение, которое можно будет скопировать и отправить.</p>
+      <form class="ft-form ft-contact-form" id="contactForm">
+        <label>Твоё имя<input type="text" id="contactName" autocomplete="name" placeholder="Как к тебе обращаться?" required></label>
+        <label>Контакт для ответа<input type="text" id="contactWay" placeholder="Telegram или другой контакт" required></label>
+        <label>Тема обращения<select id="contactTopic"><option>Вопрос по товару</option><option>Мой заказ</option><option>Экипировка для команды</option><option>Сотрудничество</option><option>Другое</option></select></label>
+        <label>Сообщение<textarea id="contactMessage" rows="5" placeholder="Расскажи, чем мы можем помочь..." required></textarea></label>
+        <button type="submit" class="button button-primary ft-submit">ПОДГОТОВИТЬ СООБЩЕНИЕ ↗</button><p class="ft-form-status" id="contactStatus" aria-live="polite"></p>
+      </form><p class="ft-form-footnote">Форма подготовит текст сообщения для копирования. Автоматическая отправка на сервер не подключена.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <a href="index.html" class="logo">FIRST<span>TOUCH</span><i>.</i></a>
+  <p>ТВОЁ ПЕРВОЕ КАСАНИЕ К ПОБЕДЕ.</p>
+  <div class="footer-bottom"><span>© 2026 FIRST TOUCH</span><span>BUILT FOR THE GAME.</span></div>
+</footer>
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-panel" id="cartPanel">
+  <div class="cart-header"><h2>ТВОЯ КОРЗИНА</h2><button id="closeCart" aria-label="Закрыть корзину">✕</button></div>
+  <div class="cart-items" id="cartItems"><p class="cart-empty">Здесь пока пусто.</p></div>
+  <div class="cart-footer"><div class="cart-total"><span>ИТОГО</span><strong id="cartTotal">0 ₽</strong></div>
+    <button class="button button-primary checkout-button" id="checkout">ОФОРМИТЬ ЗАКАЗ ↗</button>
+  </div>
+</aside>
+<script src="assets/js/products.js"></script><script src="assets/js/cart.js"></script><script src="assets/js/main.js"></script>
+<script>
+document.getElementById('contactForm').addEventListener('submit', async function(event) {
+  event.preventDefault();
+  const name = document.getElementById('contactName').value.trim();
+  const way = document.getElementById('contactWay').value.trim();
+  const topic = document.getElementById('contactTopic').value;
+  const message = document.getElementById('contactMessage').value.trim();
+  const status = document.getElementById('contactStatus');
+  const result = `FIRST TOUCH — НОВОЕ ОБРАЩЕНИЕ\\n\\nИмя: ${name}\\nКонтакт: ${way}\\nТема: ${topic}\\n\\nСообщение:\\n${message}`;
+  try { await navigator.clipboard.writeText(result); status.textContent = 'Сообщение скопировано. Теперь вставь его в удобный канал связи FIRST TOUCH.'; }
+  catch (error) { status.textContent = result; }
+});
+</script></body></html>

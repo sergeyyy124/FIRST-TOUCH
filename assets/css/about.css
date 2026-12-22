@@ -1,0 +1,356 @@
+:root {
+    --about-bg: #0B0D10;
+    --about-card: #14181F;
+    --about-white: #F5F7FA;
+    --about-muted: #9299A5;
+    --about-lime: #B8FF00;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--about-bg);
+    color: var(--about-white);
+}
+
+.about-hero {
+    min-height: 690px;
+    height: 88vh;
+    max-height: 900px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 120px 9% 80px;
+    overflow: hidden;
+    background:
+        linear-gradient(90deg, rgba(5,7,9,.94) 0%, rgba(5,7,9,.62) 55%, rgba(5,7,9,.15) 100%),
+        linear-gradient(0deg, rgba(5,7,9,.65), transparent 55%),
+        url("https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=2000&q=85") center 48% / cover;
+}
+
+.about-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, var(--about-bg), transparent 18%);
+    pointer-events: none;
+}
+
+.about-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+}
+
+.about-eyebrow,
+.about-section-label,
+.about-image-caption,
+.about-hero-number {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    color: var(--about-lime);
+}
+
+.about-hero h1,
+.about-intro h2,
+.about-values h2,
+.about-statement h2 {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 800;
+    line-height: .88;
+    letter-spacing: -2px;
+}
+
+.about-hero h1 {
+    font-size: clamp(90px, 13vw, 178px);
+    margin: 30px 0;
+}
+
+.about-hero h1 span,
+.about-intro h2 span,
+.about-values h2 span {
+    color: var(--about-lime);
+}
+
+.about-hero-content > p {
+    color: #D1D5DC;
+    font-size: 16px;
+    max-width: 390px;
+    line-height: 1.8;
+}
+
+.about-scroll {
+    display: inline-flex;
+    gap: 22px;
+    align-items: center;
+    margin-top: 45px;
+    color: white;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.about-scroll span {
+    color: var(--about-lime);
+    font-size: 20px;
+}
+
+.about-hero-number {
+    position: absolute;
+    right: 9%;
+    bottom: 65px;
+    z-index: 1;
+    color: white;
+}
+
+.about-intro,
+.about-values {
+    padding: 125px 9%;
+}
+
+.about-intro-content {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 8%;
+    margin-top: 55px;
+}
+
+.about-intro h2,
+.about-values h2 {
+    font-size: clamp(65px, 8vw, 112px);
+    margin: 0;
+}
+
+.about-intro-text {
+    padding-top: 5px;
+    max-width: 490px;
+}
+
+.about-intro-text p {
+    color: var(--about-muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0 0 20px;
+}
+
+.about-intro-text .about-lead {
+    color: white;
+    font-size: 21px;
+    line-height: 1.55;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.about-image-section {
+    padding: 0 9%;
+}
+
+.about-image {
+    min-height: 450px;
+    position: relative;
+    background:
+        linear-gradient(0deg, rgba(5,7,9,.8), transparent 50%),
+        url("https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1800&q=85") center / cover;
+}
+
+.about-image-caption {
+    position: absolute;
+    bottom: 28px;
+    left: 30px;
+    right: 30px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.about-values h2 {
+    margin-top: 45px;
+    margin-bottom: 65px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.value-card {
+    position: relative;
+    min-height: 280px;
+    padding: 35px 30px;
+    background: var(--about-card);
+    border: 1px solid rgba(255,255,255,.055);
+    transition: border-color .25s, transform .25s;
+}
+
+.value-card:hover {
+    border-color: rgba(184,255,0,.5);
+    transform: translateY(-5px);
+}
+
+.value-number {
+    color: #626A76;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.value-icon {
+    color: var(--about-lime);
+    font-size: 32px;
+    margin: 30px 0 20px;
+}
+
+.value-card h3 {
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 25px;
+    margin: 0 0 13px;
+    letter-spacing: .5px;
+}
+
+.value-card p {
+    color: var(--about-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.about-statement {
+    padding: 105px 9%;
+    background: var(--about-lime);
+    color: #0B0D10;
+}
+
+.about-statement > span {
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.about-statement h2 {
+    font-size: clamp(65px, 10vw, 135px);
+    margin: 35px 0;
+}
+
+.about-statement h2 i {
+    font-style: normal;
+    color: #fff;
+    -webkit-text-stroke: 2px #0B0D10;
+}
+
+.about-statement a {
+    display: inline-flex;
+    gap: 30px;
+    align-items: center;
+    padding: 17px 22px;
+    background: #0B0D10;
+    color: white;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.about-footer {
+    min-height: 115px;
+    padding: 30px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    background: #080A0D;
+}
+
+.about-footer p,
+.about-footer > span {
+    color: var(--about-muted);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.about-footer .logo {
+    color: white;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.about-footer .logo span {
+    color: var(--about-lime);
+}
+
+.about-footer .logo i {
+    color: var(--about-lime);
+    font-style: normal;
+}
+
+@media (max-width: 850px) {
+    .about-hero {
+        min-height: 600px;
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .about-intro,
+    .about-values {
+        padding: 90px 6%;
+    }
+
+    .about-intro-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-image-section {
+        padding: 0 6%;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .value-card {
+        min-height: 230px;
+    }
+
+    .about-statement {
+        padding: 85px 6%;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-hero {
+        min-height: 570px;
+        height: 80vh;
+    }
+
+    .about-hero h1 {
+        font-size: 88px;
+    }
+
+    .about-hero-content > p {
+        font-size: 14px;
+    }
+
+    .about-image {
+        min-height: 290px;
+    }
+
+    .about-image-caption {
+        left: 15px;
+        right: 15px;
+        bottom: 18px;
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .about-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .about-statement h2 {
+        font-size: 62px;
+    }
+}

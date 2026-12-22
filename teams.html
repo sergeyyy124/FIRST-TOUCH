@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B0D10">
+  <meta name="description" content="FIRST TOUCH — футбольная экипировка и культура игры.">
+  <title>Командам — FIRST TOUCH</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">FIRST<span>TOUCH</span><i>.</i></a>
+  <nav class="navigation" id="navigation">
+    <a href="index.html">Главная</a><a href="catalog.html">Каталог</a>
+    <a href="teams.html" class="active">Командам</a><a href="about.html">О бренде</a>
+    <a href="contacts.html">Контакты</a>
+  </nav>
+  <div class="header-actions">
+    <button class="cart-button" id="openCart">КОРЗИНА <span id="cartCount">0</span></button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+  </div>
+</header>
+<main class="ft-page">
+  <section class="ft-hero ft-teams-hero">
+    <div class="ft-hero-shade"></div><div class="ft-kicker"><span class="live-dot"></span> FIRST TOUCH / TEAM PROJECT — 002</div>
+    <div class="ft-hero-content"><span class="ft-overline">TEAMWEAR / MATCH / TRAINING</span><h1>ONE TEAM.<br><em>ONE GOAL.</em></h1><p>ОДНА ФОРМА. ОБЩАЯ ЦЕЛЬ.<br>ОДНА КОМАНДА.</p><a href="#team-request" class="button button-primary">СОБРАТЬ КОМАНДУ <span>↗</span></a></div>
+    <div class="ft-hero-bottom"><span>TEAM EQUIPMENT / FIRST TOUCH</span><span>LET'S PLAY ↓</span></div><span class="ft-hero-index">02 / 03</span>
+  </section>
+  <section class="section ft-team-intro">
+    <div class="section-heading"><div><span class="section-label">01 / TEAM EQUIPMENT</span><h2>ВМЕСТЕ К ОДНОЙ<br>ЦЕЛИ<span>.</span></h2></div></div>
+    <div class="ft-story-grid"><div class="ft-story-statement"><span class="ft-big-mark">11</span><h3>ОДИН СОСТАВ.<br><em>ОДИН ХАРАКТЕР.</em></h3></div><div class="ft-story-copy"><p class="ft-lead">От первой тренировки до игрового дня — поможем сформировать список экипировки под задачи вашей команды.</p><p>Можно обсудить игровые комплекты, тренировочную одежду и базовые аксессуары. Состав заказа, размеры, сроки и итоговая стоимость согласовываются индивидуально.</p><p class="ft-muted">Наличие конкретных моделей, возможность нанесения номеров и фамилий, а также условия командных скидок подтверждаются после уточнения заказа.</p><a class="text-link" href="#team-request">ОБСУДИТЬ ЗАКАЗ ↗</a></div></div>
+  </section>
+  <section class="ft-team-strip"><div class="ft-strip-copy"><span class="section-label">02 / BUILT TOGETHER</span><h2>READY FOR<br>THE <em>GAME.</em></h2><p>ЭКИПИРОВКА ДЛЯ ТЕХ,<br>КТО ВЫХОДИТ НА ПОЛЕ ВМЕСТЕ.</p></div><span class="ft-strip-index">FIRST TOUCH — TEAM DIVISION</span></section>
+  <section class="section ft-process"><div class="section-heading"><div><span class="section-label">03 / HOW IT WORKS</span><h2>ОТ ИДЕИ<br>ДО ИГРЫ<span>.</span></h2></div><p class="ft-heading-note">Четыре понятных шага к командному заказу.</p></div>
+    <div class="ft-process-grid">
+      <article class="ft-process-card"><span class="ft-process-number">01</span><div class="ft-symbol">↗</div><h3>ЗАПРОС</h3><p>Расскажите о команде, количестве игроков и необходимых позициях.</p><small>START HERE</small></article>
+      <article class="ft-process-card"><span class="ft-process-number">02</span><div class="ft-symbol">◈</div><h3>ПОДБОР</h3><p>Обсудим состав экипировки, модели, размеры и доступные варианты.</p><small>FIND YOUR KIT</small></article>
+      <article class="ft-process-card"><span class="ft-process-number">03</span><div class="ft-symbol">₽</div><h3>РАСЧЁТ</h3><p>Подготовим стоимость и ориентировочные сроки после проверки наличия.</p><small>DETAILS MATTER</small></article>
+      <article class="ft-process-card"><span class="ft-process-number">04</span><div class="ft-symbol">✓</div><h3>ПОДТВЕРЖДЕНИЕ</h3><p>Согласуем все детали заказа и дальнейшие шаги.</p><small>LET'S PLAY</small></article>
+    </div>
+  </section>
+  <section class="ft-form-section" id="team-request">
+    <div class="ft-form-intro"><span class="section-label">04 / TEAM REQUEST</span><h2>СОЗДАДИМ<br>ВАШУ <em>КОМАНДУ.</em></h2><p>Расскажите о своей команде. Мы подготовим предметный ответ по вашему запросу.</p><div class="ft-form-stamp"><span>FIRST TOUCH</span><b>YOUR TEAM.<br>YOUR GAME.</b></div></div>
+    <form class="ft-form" id="teamForm">
+      <div class="ft-form-heading"><span>ЗАПОЛНИТЕ ФОРМУ</span><span>01 — 04</span></div>
+      <label>Имя / контактное лицо<input name="name" autocomplete="name" placeholder="Как к вам обращаться" required></label>
+      <label>Название команды<input name="team" placeholder="Название команды" required></label>
+      <div class="ft-form-pair"><label>Количество игроков<input name="players" type="number" min="1" max="100" placeholder="Например, 18" required></label><label>Что нужно<select name="need" required><option value="">Выберите</option><option>Игровая форма</option><option>Тренировочная экипировка</option><option>Полный комплект</option><option>Другое</option></select></label></div>
+      <label>Комментарий<textarea name="comment" rows="4" placeholder="Возрастная категория, сроки, пожелания…"></textarea></label>
+      <button class="button button-primary ft-submit" type="submit">ПОДГОТОВИТЬ ЗАЯВКУ <span>↗</span></button><p class="ft-form-status" id="formNote" aria-live="polite">Заявка сформируется как текст — её можно проверить и скопировать.</p>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <a href="index.html" class="logo">FIRST<span>TOUCH</span><i>.</i></a>
+  <p>ТВОЁ ПЕРВОЕ КАСАНИЕ К ПОБЕДЕ.</p>
+  <div class="footer-bottom"><span>© 2026 FIRST TOUCH</span><span>BUILT FOR THE GAME.</span></div>
+</footer>
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-panel" id="cartPanel">
+  <div class="cart-header"><h2>ТВОЯ КОРЗИНА</h2><button id="closeCart" aria-label="Закрыть корзину">✕</button></div>
+  <div class="cart-items" id="cartItems"><p class="cart-empty">Здесь пока пусто.</p></div>
+  <div class="cart-footer"><div class="cart-total"><span>ИТОГО</span><strong id="cartTotal">0 ₽</strong></div>
+    <button class="button button-primary checkout-button" id="checkout">ОФОРМИТЬ ЗАКАЗ ↗</button>
+  </div>
+</aside>
+<script src="assets/js/products.js"></script><script src="assets/js/cart.js"></script><script src="assets/js/main.js"></script>
+<script>
+document.getElementById('teamForm').addEventListener('submit', async function(e) {
+  e.preventDefault(); const d = new FormData(this);
+  const message = ['ЗАЯВКА FIRST TOUCH — КОМАНДНЫЙ ЗАКАЗ', `Контакт: ${d.get('name')}`, `Команда: ${d.get('team')}`, `Игроков: ${d.get('players')}`, `Запрос: ${d.get('need')}`, `Комментарий: ${d.get('comment') || '—'}`].join('\\n');
+  const note = document.getElementById('formNote');
+  try { await navigator.clipboard.writeText(message); note.textContent = 'Заявка скопирована. Отправьте её через удобный канал связи FIRST TOUCH.'; }
+  catch (err) { note.textContent = message; }
+});
+</script></body></html>
